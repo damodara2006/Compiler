@@ -1,3 +1,4 @@
+<img width="1866" height="600" alt="image" src="https://github.com/user-attachments/assets/fbe7bb8e-b825-46cb-872c-712f43d2fcd0" />
 # Compiler
 
 A modern, web-based code compiler and execution environment built with React and Vite. This application provides an interactive coding interface powered by the RunCode widget, allowing users to write, compile, and execute code directly in their browser.
